@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#090d12">
+  <title>KOS-KOSAN — Horror Survival</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="hud">
+    <div class="hud-top">
+      <div class="hud-card"><span class="muted">HARI</span><strong id="day">1 / 5</strong></div>
+      <div class="hud-card"><span class="muted">ITEM</span><strong id="items">0 / 3</strong></div>
+      <div class="hud-card"><span class="muted">STATUS</span><strong id="status">Cari jalan keluar</strong></div>
+    </div>
+    <div id="crosshair">+</div>
+    <div id="message"></div>
+    <div id="hint">WASD: jalan · SHIFT: lari · E: ambil/gunakan · ESC: jeda</div>
+  </div>
+
+  <div id="start-screen" class="screen">
+    <div class="panel">
+      <p class="eyebrow">SURVIVAL HORROR • INDONESIA</p>
+      <h1>KOS-KOSAN</h1>
+      <p class="subtitle">Lima hari untuk kabur dari kos tua ini.</p>
+      <div class="story">
+        Penjaga kos mengunci semua pintu setelah tengah malam. Cari <b>3 benda penting</b> di sekitar lorong, hindari penjaga, lalu buka gerbang depan.
+      </div>
+      <ul>
+        <li>WASD untuk bergerak, mouse untuk melihat.</li>
+        <li>SHIFT untuk berlari (penjaga lebih mudah mendengarmu).</li>
+        <li>Tekan E saat dekat benda atau pintu.</li>
+        <li>Jangan sampai tertangkap. Kamu punya 5 hari.</li>
+      </ul>
+      <button id="start-button">MULAI BERMAIN</button>
+      <p class="small">Game 3D sederhana • Bisa dimainkan di browser desktop</p>
+    </div>
+  </div>
+
+  <div id="end-screen" class="screen hidden">
+    <div class="panel">
+      <p class="eyebrow" id="end-eyebrow">SELESAI</p>
+      <h1 id="end-title">KAMU KABUR!</h1>
+      <p id="end-text"></p>
+      <button id="restart-button">MAIN LAGI</button>
+    </div>
+  </div>
+
+  <div id="mobile-controls">
+    <div class="mobile-pad">
+      <button data-move="forward">▲</button>
+      <div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div>
+    </div>
+    <button id="mobile-run">LARI</button>
+    <button id="mobile-use">PAKAI</button>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
